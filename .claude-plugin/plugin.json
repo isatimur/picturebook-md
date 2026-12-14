@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "picturebook-md",
+  "displayName": "Picturebook",
+  "version": "0.1.0",
+  "description": "Give your agent a short story and pictures, get a print-ready picture book. Interior with bleed and trim marks, cover wrap with spine, and a reading view, in five themes. Install: /plugin marketplace add isatimur/picturebook-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/picturebook-md/",
+  "repository": "https://github.com/isatimur/picturebook-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

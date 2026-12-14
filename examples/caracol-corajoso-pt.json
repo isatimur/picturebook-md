@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/picturebook-md/main/schema/picturebook-md.schema.json",
+  "title": "O Caracol Corajoso",
+  "author": "Inês Valadares",
+  "age": "3-5",
+  "lang": "pt-PT",
+  "theme": "meadow",
+  "trim": "8.5x8.5",
+  "paper": "cream",
+  "cover": {
+    "image": "art/snail.svg",
+    "blurb": "O Caracol é pequeno, lento e muito curioso.\n\nUm dia, decide subir até ao topo da colina."
+  },
+  "pages": [
+    { "layout": "over", "image": "art/snail.svg", "alt": "Um caracol vermelho numa folha", "text": "Era uma vez um caracol muito pequenino." },
+    { "layout": "vignette", "image": "art/meadow.svg", "alt": "Uma colina verde ao sol", "text": "Ao longe, havia uma colina enorme e verde." },
+    { "layout": "split", "side": "left", "image": "art/snail.svg", "alt": "O caracol a olhar para cima", "text": "— Vou até lá acima — disse o caracol." },
+    { "layout": "over", "at": "top", "image": "art/meadow.svg", "alt": "As flores no caminho", "text": "Passou por flores amarelas e por pedras cinzentas." },
+    { "layout": "full", "image": "art/meadow.svg", "alt": "A colina cada vez mais perto" },
+    { "layout": "vignette", "image": "art/snail.svg", "alt": "O caracol cansado", "text": "Estava cansado, mas não desistiu." },
+    { "layout": "split", "side": "right", "image": "art/fox-hill.svg", "alt": "Uma raposa na colina", "text": "Uma raposa sorriu: — Coragem, amigo!" },
+    { "layout": "over", "image": "art/snail.svg", "alt": "O caracol a sorrir", "text": "E o caracol continuou, devagarinho." },
+    { "layout": "vignette", "image": "art/meadow.svg", "alt": "O sol a pôr-se", "text": "O sol já ia baixo quando chegou ao topo." },
+    { "layout": "full", "image": "art/meadow.svg", "alt": "A vista lá do alto", "text": "E que vista tão bonita!" }
+  ]
+}

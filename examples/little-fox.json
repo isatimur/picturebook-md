@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/picturebook-md/main/schema/picturebook-md.schema.json",
+  "title": "Fenn Finds a Friend",
+  "author": "Mira Alder",
+  "age": "3-5",
+  "lang": "en",
+  "theme": "meadow",
+  "trim": "8x8",
+  "bleed": 3,
+  "paper": "cream",
+  "cover": {
+    "image": "art/fox-hill.svg",
+    "blurb": "Fenn is a little fox with a big wish.\n\nOne sunny morning she walks down to the stream, and finds the best surprise of her whole life."
+  },
+  "pages": [
+    { "layout": "over", "image": "art/meadow.svg", "alt": "A sunny green meadow with soft clouds", "text": "One sunny morning, a little fox named Fenn went for a walk." },
+    { "layout": "split", "side": "left", "image": "art/fox-walk.svg", "alt": "Fenn the fox walking between two big trees", "text": "She walked past the big green trees." },
+    { "layout": "vignette", "image": "art/fox-hill.svg", "alt": "Fenn sitting on a grassy hill", "text": "Up the hill she climbed, and down the other side." },
+    { "layout": "over", "at": "top", "image": "art/fox-walk.svg", "alt": "Fenn walking, with a quiet forest behind her", "text": "Everything was quiet. Too quiet, thought Fenn." },
+    { "layout": "full", "image": "art/meadow.svg", "alt": "An empty meadow, wide and still" },
+    { "layout": "split", "side": "right", "image": "art/fox-hill.svg", "alt": "Fenn sitting in the grass", "text": "She sat down in the soft grass and sighed.\n\n\"I wish I had a friend.\"" },
+    { "layout": "vignette", "image": "art/meadow.svg", "alt": "Wind moving across the meadow", "text": "A breeze blew by and tickled her nose." },
+    { "layout": "over", "image": "art/fox-rabbit.svg", "alt": "A stream, with Fenn on the bank and a rabbit across the water", "text": "Then Fenn heard a tiny sound by the stream." },
+    { "layout": "split", "side": "left", "image": "art/fox-rabbit.svg", "alt": "The stream and the reeds", "text": "Splash! Splash!\n\nWho could it be?" },
+    { "layout": "full", "image": "art/fox-rabbit.svg", "alt": "A small white rabbit sitting by the stream", "text": "A small white rabbit!" },
+    { "layout": "vignette", "image": "art/fox-rabbit.svg", "alt": "Fenn and the rabbit looking at each other", "text": "\"Hello,\" said Fenn." },
+    { "layout": "over", "at": "top", "image": "art/fox-rabbit.svg", "alt": "The rabbit waving a paw", "text": "\"Hello,\" said the rabbit. \"I am Rumi.\"" },
+    { "layout": "split", "side": "left", "image": "art/meadow.svg", "alt": "Flowers on a hill", "text": "Rumi was looking for someone to play with." },
+    { "layout": "over", "image": "art/fox-hill.svg", "alt": "Fenn smiling on the hill", "text": "\"So am I!\" said Fenn. \"Let's be friends!\"" },
+    { "layout": "vignette", "image": "art/fox-walk.svg", "alt": "Fenn running along the stream", "text": "They hopped and ran along the stream." },
+    { "layout": "over", "at": "top", "image": "art/fox-walk.svg", "alt": "Fenn under a big sky", "text": "They counted the clouds and the yellow flowers." },
+    { "layout": "full", "image": "art/meadow.svg", "alt": "Flowers in the long grass" },
+    { "layout": "split", "side": "right", "image": "art/fox-rabbit.svg", "alt": "Two friends side by side", "text": "They shared a snack of sweet red berries." },
+    { "layout": "vignette", "image": "art/fox-hill.svg", "alt": "Fenn telling a story", "text": "They told each other their favourite stories." },
+    { "layout": "over", "at": "middle", "image": "art/fox-rabbit.svg", "alt": "The sun low over the hills", "text": "The sun began to sink behind the hills." },
+    { "layout": "split", "side": "left", "image": "art/fox-walk.svg", "alt": "Fenn heading home", "text": "\"Will you come again tomorrow?\" asked Rumi." },
+    { "layout": "over", "image": "art/fox-hill.svg", "alt": "Fenn on the hill at the end of the day", "text": "\"Of course,\" said Fenn. \"That is what friends do.\"" },
+    { "layout": "vignette", "image": "art/fox-rabbit.svg", "alt": "Fenn and Rumi by the stream", "text": "And that night, Fenn fell asleep smiling." },
+    { "layout": "full", "image": "art/meadow.svg", "alt": "The meadow, warm and still", "text": "The End" }
+  ]
+}

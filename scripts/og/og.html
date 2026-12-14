@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Picturebook social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&amp;family=Andika:wght@400;700&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: radial-gradient(ellipse 60% 90% at 20% 40%, #fffdf6, #fde9c8); color: #5b3523; font-family: "Andika", system-ui, sans-serif; position: relative; }
+  .cloth { position: absolute; left: 700px; right: -160px; top: 90px; bottom: -200px; transform: rotate(-5deg); background-color: #fbfdff; background-image: linear-gradient(90deg, rgba(104,162,214,.42) 50%, transparent 50%), linear-gradient(rgba(104,162,214,.42) 50%, transparent 50%); background-size: 64px 64px; box-shadow: 0 30px 60px rgba(91,53,35,.2); }
+  .copy { position: absolute; left: 70px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .brand { display: flex; align-items: center; gap: 14px; font: 700 26px/1 "Baloo 2", sans-serif; color: #c96a12; }
+  .brand img { width: 46px; height: 46px; }
+  h1 { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 128px; line-height: .86; letter-spacing: -.035em; }
+  p { font-family: "Baloo 2", sans-serif; font-weight: 700; font-size: 33px; line-height: 1.12; max-width: 540px; }
+  .tags { display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { background: #d3eaf5; border-radius: 999px; padding: 11px 20px; font: 600 20px/1 "Baloo 2", sans-serif; }
+  .cover { position: absolute; width: 300px; right: 60px; top: 34px; transform: rotate(5deg); box-shadow: 0 2px 4px rgba(0,0,0,.15), 0 26px 44px rgba(60,40,20,.36); border-radius: 3px 8px 8px 3px; }
+  .open { position: absolute; width: 600px; right: -10px; bottom: 40px; transform: rotate(-7deg); border-radius: 8px; box-shadow: 0 6px 0 #f1e2bf, 0 40px 50px rgba(60,40,20,.4); }
+  .wave { position: absolute; left: 0; bottom: 0; width: 700px; height: 80px; }
+</style>
+</head>
+<body>
+  <div class="cloth"></div>
+  <div class="copy">
+    <div class="brand"><img src="../../site/favicon.svg" alt="">picturebook-md</div>
+    <h1>Picture<br>book</h1>
+    <p>Give your agent a short story and pictures, get a print-ready picture book.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="cover" src="../../site/shots/cover-meadow.jpg" alt="">
+  <img class="open" src="../../site/shots/spread-meadow.jpg" alt="">
+  <svg class="wave" viewBox="0 0 700 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C100 10 200 10 300 34 C400 58 480 60 560 44 L560 80 L0 80Z" fill="#bfe3f2"/></svg>
+</body>
+</html>

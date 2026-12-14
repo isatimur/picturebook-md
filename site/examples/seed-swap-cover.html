@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-part="cover">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Seed Who Would Not Sleep: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..900;1,9..144,400..700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&amp;display=swap">
+<style>
+@page{size:614.76mm 230mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d3c8;min-height:100vh;padding:28px 16px;display:flex;flex-direction:column;align-items:center;gap:26px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.sheet{position:relative;flex:none;overflow:hidden;background:#fff;font-size:calc(var(--fs)*1mm);box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 34px rgba(0,0,0,.18)}
+.bleedbox,.trim{position:absolute;overflow:visible}
+.bleedbox{overflow:hidden;background:var(--paper,#fff)}
+.pic{position:absolute;background-size:cover;background-position:center;background-repeat:no-repeat}
+.pic.noimg{background-color:var(--soft,#ddd)}
+.text{position:absolute;display:flex;align-items:center;overflow:hidden}
+.text .t{width:100%;font-size:calc(1em*var(--scale,1))}
+.text p+p{margin-top:.5em}
+.t-over,.t-full{align-items:flex-end}
+.t-over.at-top{align-items:flex-start}
+.t-over.at-middle{align-items:center}
+.t-over .t,.t-full .t{width:fit-content;max-width:100%;margin-inline:auto}
+.t-split,.t-vignette{text-align:center}
+.cv-title{align-items:flex-start}
+.cv-spine .t{writing-mode:vertical-rl;white-space:nowrap;text-align:center}
+.cv-spine{justify-content:center}
+.cv-title .t,.cv-author .t,.cv-age .t,.cv-blurb .t{text-align:center}
+.spine,.back{position:absolute}
+.mk{position:absolute;background:#000;display:block}
+.blank-side{background:transparent;box-shadow:none}
+.clip{position:relative;overflow:hidden;flex:none;box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 34px rgba(0,0,0,.18)}
+.clip .sheet{position:absolute;top:0;left:0;box-shadow:none}
+.spread{position:relative;display:flex;direction:ltr;flex:none;box-shadow:0 14px 34px rgba(0,0,0,.2)}
+.spread .sheet{box-shadow:none}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:14mm;margin-left:-7mm;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(0,0,0,.16) 46%,rgba(0,0,0,.2) 50%,rgba(0,0,0,.16) 54%,transparent)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.preview .row{display:flex;direction:ltr;gap:6mm;align-items:flex-start;flex:none}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{margin:0;padding:0}
+  body{background:none;display:block;min-height:0}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always;margin:0}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+  .zoomme{zoom:1!important}
+}
+
+.theme-storybook{--paper:#f4ead2;--ink:#2b2340;--accent:#b8862f;--soft:#e4d6b4;--cover:#23305e;color:#2b2340}
+.theme-storybook .text{font-family:"Newsreader","Iowan Old Style",Georgia,"Noto Naskh Arabic","Noto Serif JP",serif;font-style:italic;font-weight:500;line-height:1.38;color:#2b2340}
+.theme-storybook .t-over .t,.theme-storybook .t-full .t{background:rgba(244,234,210,.96);border:.45mm solid #b8862f;outline:.3mm solid #b8862f;outline-offset:-1.5mm;border-radius:.35em;padding:.65em 1.15em;box-shadow:0 .3em .9em rgba(30,25,60,.28);text-align:center}
+.theme-storybook .t-split{text-align:start;font-size:1.42em;line-height:1.45}
+.theme-storybook .t-vignette{font-size:1.34em}
+.theme-storybook .vig{border-radius:50%;border:.9mm solid #b8862f;outline:.35mm solid #b8862f;outline-offset:1.2mm;box-shadow:0 1.2mm 4mm rgba(30,25,60,.3)}
+.theme-storybook .cv-title h1{font-family:"Fraunces","Noto Naskh Arabic",Georgia,serif;font-weight:800;font-size:2.9em;line-height:1.02;color:#f9e9b6;-webkit-text-stroke:.3em #23305e;paint-order:stroke fill;font-style:normal}
+.theme-storybook .cv-sub{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:1.3em;margin-top:.4em;color:#f9e9b6;-webkit-text-stroke:.3em #23305e;paint-order:stroke fill}
+.theme-storybook .cv-author{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.3em;letter-spacing:.14em;text-transform:uppercase;align-items:flex-end;justify-content:center}
+.theme-storybook .cv-author p{display:inline-block;color:#f9e9b6;background:#23305e;border:.4mm solid #b8862f;padding:.2em 1em;border-radius:.2em}
+.theme-storybook .cv-author .t{width:auto;margin:0 auto}
+.theme-storybook .back{background:#23305e radial-gradient(rgba(184,134,47,.5) .25mm,transparent .3mm) 0 0/6mm 6mm}
+.theme-storybook .spine{background:#23305e;border-inline:.5mm solid #b8862f}
+.theme-storybook .cv-blurb{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:1.25em;line-height:1.45;color:#f4ead2}
+.theme-storybook .cv-age{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:.85em;letter-spacing:.14em;text-transform:uppercase;color:#b8862f}
+.theme-storybook .cv-spine{font-family:"Fraunces",Georgia,serif;font-weight:700;color:#f9e9b6;font-size:.85em}
+
+.im0{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiNjZmU4ZjUiLz4KICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNDAiIHI9IjYwIiBmaWxsPSIjZmZlMjdhIi8+CiAgPGcgZmlsbD0iI2ZmZiI+PGVsbGlwc2UgY3g9IjU2MCIgY3k9IjE3MCIgcng9IjkwIiByeT0iMjgiLz48ZWxsaXBzZSBjeD0iNjEwIiBjeT0iMTUwIiByeD0iNTIiIHJ5PSIyOCIvPjwvZz4KICA8cmVjdCB5PSI1MjAiIHdpZHRoPSI4MDAiIGhlaWdodD0iMjgwIiBmaWxsPSIjOGE1YTNjIi8+CiAgPHBhdGggZD0iTTAgNTIwIEMxMjAgNTAwIDI0MCA1NDAgMzYwIDUyMCBDNDgwIDUwMCA2MDAgNTQwIDgwMCA1MTYgTDgwMCA1NjAgTDAgNTYwWiIgZmlsbD0iIzZiM2EyMiIvPgogIDxnIGZpbGw9IiM2YjNhMjIiPjxlbGxpcHNlIGN4PSIxMjAiIGN5PSI2NTAiIHJ4PSIzMCIgcnk9IjE0Ii8+PGVsbGlwc2UgY3g9IjY0MCIgY3k9IjcwMCIgcng9IjQwIiByeT0iMTYiLz48ZWxsaXBzZSBjeD0iMjYwIiBjeT0iNzQwIiByeD0iMjYiIHJ5PSIxMiIvPjwvZz4KICA8cGF0aCBkPSJNNDAwIDUyMCBDNDAwIDQyMCAzOTYgMzYwIDQxMCAyOTAiIHN0cm9rZT0iIzRmOWI1YiIgc3Ryb2tlLXdpZHRoPSIxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTQxMCAzNDAgQzQ3MCAyNzAgNTYwIDI5MCA1NzAgMzUwIEM1MDAgMzcyIDQ0MCAzNjAgNDEwIDM0MFoiIGZpbGw9IiM4MmMyNmIiLz4KICA8cGF0aCBkPSJNNDA4IDQwMCBDMzUwIDM0MCAyNzAgMzUwIDI1NiA0MTAgQzMyMCA0MzAgMzgwIDQyMCA0MDggNDAwWiIgZmlsbD0iIzVlYWI1NyIvPgogIDxwYXRoIGQ9Ik00MTAgMjkwIEMzODAgMjQwIDQyMCAyMDAgNDQwIDE4MCBDNDcwIDIxMCA0NTAgMjYyIDQxMCAyOTBaIiBmaWxsPSIjYTlkODhhIi8+CiAgPGNpcmNsZSBjeD0iNDAwIiBjeT0iNTYwIiByPSIxNCIgZmlsbD0iI2M5YTM2YiIvPgo8L3N2Zz4K")}
+.im1{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiMxYjIxNTAiLz4KICA8Y2lyY2xlIGN4PSI0MDAiIGN5PSI0MDAiIHI9IjMzMCIgZmlsbD0iIzIzMmM2NiIvPgogIDxnIGZpbGw9IiNmZGYzZDAiPjxjaXJjbGUgY3g9IjExMCIgY3k9IjEyMCIgcj0iNSIvPjxjaXJjbGUgY3g9IjY0MCIgY3k9IjEzMCIgcj0iNiIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjQyMCIgcj0iNCIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iNTYwIiByPSI1Ii8+PGNpcmNsZSBjeD0iMjIwIiBjeT0iNzAwIiByPSI0Ii8+PGNpcmNsZSBjeD0iNjAwIiBjeT0iNjkwIiByPSI2Ii8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iOTAiIHI9IjMiLz48Y2lyY2xlIGN4PSI0NzAiIGN5PSI3MTAiIHI9IjMiLz48L2c+CiAgPGcgZmlsbD0iI2Y2Yzg1ZiI+PHBhdGggZD0iTTE4MCAyNTAgbDEwIDI0IDI2IDMgLTE5IDE4IDUgMjYgLTIyIC0xMyAtMjIgMTMgNSAtMjYgLTE5IC0xOCAyNiAtM3oiLz48cGF0aCBkPSJNNTkwIDU2MCBsOCAyMCAyMiAyIC0xNiAxNSA0IDIyIC0xOCAtMTEgLTE4IDExIDQgLTIyIC0xNiAtMTUgMjIgLTJ6Ii8+PC9nPgogIDxwYXRoIGQ9Ik00NzAgMjIwIEMzNTAgMjQwIDI5MCAzNDAgMzMwIDQ1MCBDMzcwIDU2MCA1MDAgNjAwIDU5MCA1NDAgQzQ5MCA1NjAgNDEwIDQ5MCA0MTAgNDAwIEM0MTAgMzMwIDQzMCAyNzAgNDcwIDIyMFoiIGZpbGw9IiNmZGYzZDAiLz4KICA8Y2lyY2xlIGN4PSIzNTIiIGN5PSI0NzAiIHI9IjQiIGZpbGw9IiNmMWUzYjAiLz4KPC9zdmc+Cg==")}
+.im2{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiNiZmUzZjIiLz4KICA8cmVjdCB5PSIwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0iI2NkZWJmNiIvPgogIDxjaXJjbGUgY3g9IjYxMCIgY3k9IjE1MCIgcj0iNjIiIGZpbGw9IiNmZmUyN2EiLz4KICA8ZyBmaWxsPSIjZmZmIj48ZWxsaXBzZSBjeD0iMTcwIiBjeT0iMTMwIiByeD0iODYiIHJ5PSIzMCIvPjxlbGxpcHNlIGN4PSIyMjUiIGN5PSIxMDgiIHJ4PSI1MiIgcnk9IjMwIi8+PGVsbGlwc2UgY3g9IjQ4MCIgY3k9IjIxNSIgcng9IjcyIiByeT0iMjQiLz48ZWxsaXBzZSBjeD0iNTI4IiBjeT0iMTk4IiByeD0iNDIiIHJ5PSIyNCIvPjwvZz4KICA8cGF0aCBkPSJNMCA0NzAgQzEyMCAzODAgMjYwIDM5MCAzODAgNDUwIEM1MDAgNTEwIDY0MCAzODAgODAwIDQ0MCBMODAwIDgwMCBMMCA4MDBaIiBmaWxsPSIjYTlkODhhIi8+CiAgPHBhdGggZD0iTTAgNTYwIEMxNTAgNDkwIDMwMCA1MjAgNDMwIDU3MCBDNTYwIDYyMCA2ODAgNTIwIDgwMCA1NjAgTDgwMCA4MDAgTDAgODAwWiIgZmlsbD0iIzgyYzI2YiIvPgogIDxwYXRoIGQ9Ik0wIDY2MCBDMTYwIDYxMCAzMjAgNjQwIDQ2MCA2ODAgQzYwMCA3MjAgNzAwIDY1MCA4MDAgNjcwIEw4MDAgODAwIEwwIDgwMFoiIGZpbGw9IiM1ZWFiNTciLz4KICA8ZyBzdHJva2U9IiMzZDhhNDUiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj48cGF0aCBkPSJNMTIwIDY0MFY3MDAiLz48cGF0aCBkPSJNMzMwIDY5MFY3NTAiLz48cGF0aCBkPSJNNTYwIDY1MFY3MTIiLz48cGF0aCBkPSJNNzAwIDcwMFY3NjAiLz48L2c+CiAgPGcgZmlsbD0iI2ZmZDIzZiI+PGNpcmNsZSBjeD0iMTIwIiBjeT0iNjM0IiByPSIyMCIvPjxjaXJjbGUgY3g9IjMzMCIgY3k9IjY4NCIgcj0iMjAiLz48Y2lyY2xlIGN4PSI3MDAiIGN5PSI2OTQiIHI9IjIwIi8+PC9nPgogIDxnIGZpbGw9IiNmZjhmYTMiPjxjaXJjbGUgY3g9IjU2MCIgY3k9IjY0NCIgcj0iMjAiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjcyMCIgcj0iMTYiLz48L2c+CiAgPGcgZmlsbD0iI2ZmZiI+PGNpcmNsZSBjeD0iMTIwIiBjeT0iNjM0IiByPSI3Ii8+PGNpcmNsZSBjeD0iMzMwIiBjeT0iNjg0IiByPSI3Ii8+PGNpcmNsZSBjeD0iNTYwIiBjeT0iNjQ0IiByPSI3Ii8+PGNpcmNsZSBjeD0iNzAwIiBjeT0iNjk0IiByPSI3Ii8+PC9nPgo8L3N2Zz4K")}
+.im3{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiNmYmU5YzIiLz4KICA8Y2lyY2xlIGN4PSI2NDAiIGN5PSIxNTAiIHI9IjcwIiBmaWxsPSIjZmZkMzZhIi8+CiAgPHBhdGggZD0iTTAgNTIwIEMxNjAgNDUwIDMyMCA0ODAgNDYwIDUzMCBDNjAwIDU4MCA3MDAgNTIwIDgwMCA1NDAgTDgwMCA4MDAgTDAgODAwWiIgZmlsbD0iIzllZDE4NCIvPgogIDxwYXRoIGQ9Ik0wIDY1MCBDMTgwIDYwMCAzNDAgNjQwIDUwMCA2ODAgQzY0MCA3MTUgNzIwIDY4MCA4MDAgNjkwIEw4MDAgODAwIEwwIDgwMFoiIGZpbGw9IiM2ZmI4NzIiLz4KICA8cGF0aCBkPSJNMTEwIDU2MCBDMjIwIDQ0MCAzODAgNDUwIDQ3MCA1NjBaIiBmaWxsPSIjNGY5YjViIi8+PHBhdGggZD0iTTI0MCAzMDAgQzMzMCAzODAgMzMwIDQ3MCAyODAgNTQwIEMxOTAgNDcwIDE4MCAzNzAgMjQwIDMwMFoiIGZpbGw9IiM1ZWFiNTciLz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgNTIwKSI+CiAgICA8cGF0aCBkPSJNLTE3MCAxMDAgQy0yMDAgMjAgLTE2MCAtMTAgLTEwMCAtMjAgQzAgLTM0IDEwMCAtMzQgMTgwIC0xMCBDMjQwIDEwIDI1MCA4MCAyMDAgMTAwWiIgZmlsbD0iI2YyYjg4MCIvPgogICAgPHBhdGggZD0iTTE3MCAtMTAgQzIxMCAtNjAgMjAwIC0xMjAgMTgwIC0xNjAiIHN0cm9rZT0iI2YyYjg4MCIgc3Ryb2tlLXdpZHRoPSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxNSAtNCBDMjYyIC01MCAyNjggLTExMCAyNjAgLTE1MCIgc3Ryb2tlPSIjZjJiODgwIiBzdHJva2Utd2lkdGg9IjIyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxjaXJjbGUgY3g9IjE4MCIgY3k9Ii0xNjYiIHI9IjE1IiBmaWxsPSIjM2IyMjE2Ii8+PGNpcmNsZSBjeD0iMjYwIiBjeT0iLTE1NiIgcj0iMTUiIGZpbGw9IiMzYjIyMTYiLz4KICAgIDxjaXJjbGUgY3g9Ii0yMCIgY3k9Ii03MCIgcj0iMTMwIiBmaWxsPSIjZTg0NzNhIi8+PGNpcmNsZSBjeD0iLTIwIiBjeT0iLTcwIiByPSI5NiIgZmlsbD0iI2YwNmE1YSIvPjxjaXJjbGUgY3g9Ii0yMCIgY3k9Ii03MCIgcj0iNjIiIGZpbGw9IiNlODQ3M2EiLz48Y2lyY2xlIGN4PSItMjAiIGN5PSItNzAiIHI9IjI4IiBmaWxsPSIjZjA2YTVhIi8+CiAgICA8cGF0aCBkPSJNMjA1IDcwIFEyMzAgODYgMjUyIDY0IiBzdHJva2U9IiMzYjIyMTYiIHN0cm9rZS13aWR0aD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgo8L3N2Zz4K")}
+</style>
+</head>
+<body>
+<section class="sheet zoomme cover theme-storybook" id="cover" data-w="614.76" data-tw="594.76" data-th="210" data-spine="0.76" data-spine-x="297" data-hinge="8" data-safe="10" style="width:614.76mm;height:230mm;--fs:7.56">
+<div class="bleedbox" style="left:7mm;top:7mm;width:600.76mm;height:216mm;"><div class="trim" style="left:3mm;top:3mm;width:594.76mm;height:210mm"><div class="back" style="left:-3mm;top:-3mm;width:300mm;height:216mm"></div><div class="pic cv-art im0" role="img" aria-label="Cover of The Seed Who Would Not Sleep" style="left:297.76mm;top:-3mm;width:300mm;height:216mm"></div><div class="spine" style="left:297mm;top:-3mm;width:0.76mm;height:216mm"></div><div class="text cv-title" data-zone="front" style="left:305.76mm;top:10mm;width:279mm;height:76mm"><div class="t"><h1 dir="auto">The Seed Who Would Not Sleep</h1></div></div><div class="text cv-author" data-zone="front" style="left:305.76mm;top:177.2mm;width:279mm;height:22.8mm"><div class="t"><p dir="auto">Inge Halvorsen</p></div></div><div class="text cv-blurb" data-zone="back" style="left:10mm;top:10mm;width:279mm;height:95mm"><div class="t"><p dir="auto">Under the soil, every seed sleeps until spring.</p><p dir="auto">Every seed but one.</p></div></div><div class="text cv-age" data-zone="back" style="left:10mm;top:112.6mm;width:279mm;height:19mm"><div class="t"><p dir="auto">Ages <bdi dir="ltr">4-7</bdi></p></div></div></div></div>
+<i class="mk" style="left:0mm;top:9.95mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:9.95mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:0mm;top:219.95mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:9.95mm;top:224mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:608.76mm;top:9.95mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:604.71mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:608.76mm;top:219.95mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:604.71mm;top:224mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:306.95mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:306.95mm;top:224mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:307.71mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:307.71mm;top:224mm;width:0.1mm;height:6mm"></i></section>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.text').forEach(function(t){var s=1;t.style.setProperty('--scale','1');while(t.scrollHeight>t.clientHeight+1&&s>0.4){s=Math.round((s-0.03)*100)/100;t.style.setProperty('--scale',String(s));}t.setAttribute('data-scale',String(s));if(s<min)min=s;if(t.scrollHeight>t.clientHeight+1)bad++;});var r=document.documentElement;r.setAttribute('data-min-scale',String(min));r.setAttribute('data-fit',bad?'overflow':'ok');}
+function zoom(){var p=matchMedia('print').matches;document.querySelectorAll('.zoomme').forEach(function(e){var w=parseFloat(e.getAttribute('data-w'))*3.7795;var z=Math.min(1.6,(document.documentElement.clientWidth-32)/w);e.style.zoom=p||!(z>0)?'':String(z);});}
+function go(){zoom();fit();}
+go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener('load',go);addEventListener('resize',zoom);addEventListener('beforeprint',go);addEventListener('afterprint',go);})();</script>
+</body>
+</html>

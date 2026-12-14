@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/picturebook-md/main/schema/picturebook-md.schema.json",
+  "title": "Pip Won't Jump",
+  "subtitle": "A frog, a pond and one big splash",
+  "author": "Dana Okafor-Reyes",
+  "illustrator": "Art by the author",
+  "age": "4-6",
+  "lang": "en",
+  "theme": "crayon",
+  "trim": "10x8",
+  "paper": "white",
+  "cover": {
+    "image": "art/pond.svg",
+    "blurb": "Every frog on the pond can jump. Every frog but Pip.\n\nWhat is a frog to do?"
+  },
+  "pages": [
+    { "layout": "over", "image": "art/pond.svg", "alt": "A round green frog on a lily pad", "text": "Pip was a frog who did not like to jump." },
+    { "layout": "split", "side": "left", "image": "art/pond.svg", "alt": "A wide blue pond", "text": "All the other frogs went SPLASH!" },
+    { "layout": "vignette", "image": "art/pond.svg", "alt": "Pip on the bank, looking down", "text": "Pip sat on the bank and looked at the water." },
+    { "layout": "over", "at": "top", "image": "art/pond.svg", "alt": "Ripples on the pond", "text": "\"It is too wet,\" said Pip." },
+    { "layout": "split", "side": "right", "image": "art/pond.svg", "alt": "Lily pads in a row", "text": "\"It is too cold,\" said Pip.\n\n\"It is too deep.\"" },
+    { "layout": "full", "image": "art/pond.svg", "alt": "The whole pond, shining", "text": "The other frogs just laughed and played." },
+    { "layout": "vignette", "image": "art/snail.svg", "alt": "A red snail on a leaf", "text": "A snail slid by. \"Try one small hop,\" she said." },
+    { "layout": "over", "image": "art/pond.svg", "alt": "Pip with his eyes shut tight", "text": "Pip closed his eyes. He counted to three." },
+    { "layout": "split", "side": "left", "image": "art/pond.svg", "alt": "A big circle of ripples", "text": "One. Two. Three!" },
+    { "layout": "full", "image": "art/pond.svg", "alt": "Water flying everywhere", "text": "SPLASH!" },
+    { "layout": "vignette", "image": "art/pond.svg", "alt": "Pip floating happily", "text": "It was not wet. Well, it was a little wet." },
+    { "layout": "over", "at": "top", "image": "art/pond.svg", "alt": "Pip smiling", "text": "It was the best thing Pip had ever done." },
+    { "layout": "split", "side": "right", "image": "art/pond.svg", "alt": "Frogs cheering", "text": "\"Again!\" cried all the frogs." },
+    { "layout": "full", "image": "art/pond.svg", "alt": "Pip jumping with joy", "text": "And Pip jumped again, and again, and again." }
+  ]
+}

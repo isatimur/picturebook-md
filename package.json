@@ -1,0 +1,55 @@
+{
+  "name": "picturebook-md",
+  "version": "0.1.0",
+  "description": "Give your agent a short story and pictures, get a print-ready picture book. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "picturebook-md": "cli/picturebook-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "skill-kit check",
+    "print-check": "skill-kit print-check",
+    "site": "node scripts/build-site.mjs",
+    "og": "skill-kit og",
+    "shots": "skill-kit shots"
+  },
+  "devDependencies": {
+    "skill-kit": "github:isatimur/skill-kit#v1"
+  },
+  "skill-kit": {
+    "iconBg": "#fff6e5"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "picture-book",
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/picturebook-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/picturebook-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/picturebook-md/issues"
+  },
+  "license": "MIT"
+}

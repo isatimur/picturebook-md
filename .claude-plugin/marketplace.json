@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "picturebook-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent a short story and pictures, get a print-ready picture book. Install via /plugin marketplace add isatimur/picturebook-md or npx skills add isatimur/picturebook-md.",
+  "plugins": [
+    {
+      "name": "picturebook-md",
+      "source": "./",
+      "description": "picturebook-md skill: story and pictures → JSON → validate → theme previews → interior, cover wrap and reading view.",
+      "homepage": "https://isatimur.github.io/picturebook-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

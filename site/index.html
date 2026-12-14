@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Picturebook · Give your agent a short story and pictures, get a print-ready picture book.</title>
+<meta name="description" content="Give your agent a short story and pictures, get a print-ready picture book. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/picturebook-md/">
+<meta name="theme-color" content="#fffdf8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Picturebook">
+<meta property="og:description" content="Give your agent a short story and pictures, get a print-ready picture book.">
+<meta property="og:url" content="https://isatimur.github.io/picturebook-md/">
+<meta property="og:image" content="https://isatimur.github.io/picturebook-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Picturebook: an open picture book next to its cover, with a little orange fox on the cover.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&amp;family=Andika:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="picturebook-md home"><img src="favicon.svg" width="48" height="48" alt="">picturebook</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/picturebook-md">GitHub</a></li>
+        <li><a class="btn" href="#install">Get started</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title"><span class="mark">Picturebook<svg class="rays" viewBox="0 0 70 62" aria-hidden="true"><g stroke="#ef8a2b" stroke-width="9" stroke-linecap="round"><path d="M6 52 L10 32"/><path d="M26 30 L40 12"/><path d="M48 34 L66 26"/></g></svg></span></h1>
+        <p class="sub">Give your agent a short story and pictures, get a print-ready picture book.</p>
+        <ul class="pills">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#5b3523" d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.08 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>Open-source agent skill</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l6 6-6 6" fill="none" stroke="#5b3523" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 19h8" stroke="#5b3523" stroke-width="2.6" stroke-linecap="round"/></svg>Zero-dependency CLI</li>
+        </ul>
+        <p class="lede">Your agent writes a small JSON file. The engine turns it into an interior with bleed and trim marks, a cover wrap with the right spine width, and a reading view for the screen.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started <span aria-hidden="true">→</span></a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/picturebook-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/picturebook-md render story.json</code></p>
+      </div>
+
+      <div class="hero-art">
+        <div class="cloth" aria-hidden="true"></div>
+        <svg class="leaves" viewBox="0 0 300 220" aria-hidden="true"><g fill="#5eab57"><path d="M150 210 C90 160 80 80 120 20 C170 60 190 140 150 210Z"/><path d="M150 210 C200 170 260 120 290 50 C220 50 160 100 150 210Z" fill="#82c26b"/><path d="M148 212 C100 190 40 150 10 90 C70 80 130 120 148 212Z" fill="#4f9b5b"/></g><g stroke="#3d8a45" stroke-width="3" fill="none" stroke-linecap="round"><path d="M150 208 C135 150 128 90 122 30"/><path d="M152 206 C190 150 240 100 282 56"/><path d="M146 208 C110 170 60 130 20 96"/></g></svg>
+        <div class="stage">
+          <div class="mug" aria-hidden="true"><i></i></div>
+          <div class="stand"><img src="shots/cover-meadow.jpg" width="1250" height="1250" alt="The cover of the example book Fenn Finds a Friend: a little orange fox on a green hill under a blue sky."></div>
+          <div class="open"><div class="pages"><img src="shots/spread-meadow.jpg" width="2500" height="1250" alt="An open spread of the example book: Fenn the fox walks between two trees on the left, and sits on a hill on the right."></div></div>
+        </div>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C140 20 280 20 420 60 C560 100 640 110 760 80 C860 56 900 60 960 80 L960 140 L0 140Z" fill="#bfe3f2"/><path d="M0 100 C160 70 300 80 440 104 C560 124 700 130 820 112 L820 140 L0 140Z" fill="#a9d6ea"/></svg>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">What it does</h2>
+      <ul class="facts">
+        <li><b>Pages that print.</b> Four layouts per page: full bleed, picture beside text, text over a picture, and a vignette.</li>
+        <li><b>Text stays safe.</b> Words keep inside the safe zone and never sit in the gutter. A test checks every layout.</li>
+        <li><b>A spine that fits.</b> The cover wrap takes its spine width from the page count and the paper stock.</li>
+        <li><b>Five themes.</b> Each one has its own lettering, caption cards and cover.</li>
+        <li><b>Any language.</b> Arabic and Hebrew books turn right to left. User text is escaped.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <p class="ask">“Make a bedtime book about a small boat that sails to meet the moon. Eight inches square, cream paper.”</p>
+      <ol class="steps">
+        <li><b>Tell the story.</b> Give your agent the words and the pictures. SVG, PNG or JPEG files, or a flat colour for a page.</li>
+        <li><b>It writes the book.</b> The agent saves a <code>book.json</code>, validates it, and shows your story in three themes.</li>
+        <li><b>You get the files.</b> An interior with bleed and trim marks, a cover wrap, and a reading view. Print the HTML to PDF.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Every picture here is real output from the engine: the same story in five typographic worlds. Open one to read the whole book.</p>
+      <div class="shelf">
+        <figure><a href="examples/little-fox-meadow-reading.html"><img src="shots/cover-meadow.jpg" width="1250" height="1250" loading="lazy" alt="Meadow theme cover: chunky round lettering over a sunny sky"><figcaption><b>meadow</b>Sunny and soft. Round lettering, cream caption cards.</figcaption></a></figure>
+        <figure><a href="examples/little-fox-storybook-reading.html"><img src="shots/cover-storybook.jpg" width="1250" height="1250" loading="lazy" alt="Storybook theme cover: gold serif lettering outlined in midnight blue"><figcaption><b>storybook</b>Fairy-tale serif, parchment, gold double rules.</figcaption></a></figure>
+        <figure><a href="examples/little-fox-crayon-reading.html"><img src="shots/cover-crayon.jpg" width="1250" height="1250" loading="lazy" alt="Crayon theme cover: bubbly red lettering with a hard ink shadow"><figcaption><b>crayon</b>Loud and hand-made. Ink outlines, sticker captions.</figcaption></a></figure>
+        <figure><a href="examples/little-fox-bedtime-reading.html"><img src="shots/cover-bedtime.jpg" width="1250" height="1250" loading="lazy" alt="Bedtime theme cover: soft lettering in moon cream on a night blue outline"><figcaption><b>bedtime</b>Indigo pages, moon-yellow accents, glowing circles.</figcaption></a></figure>
+        <figure><a href="examples/little-fox-paperboard-reading.html"><img src="shots/cover-paperboard.jpg" width="1250" height="1250" loading="lazy" alt="Paperboard theme cover: mustard serif lettering outlined in dark teal"><figcaption><b>paperboard</b>Mid-century flat colour, teal blocks, arch pictures.</figcaption></a></figure>
+      </div>
+      <div class="spreads">
+        <figure><img src="shots/spread-storybook.jpg" width="2500" height="1250" loading="lazy" alt="A spread in the storybook theme: Fenn the fox beside a framed caption in italic serif"><figcaption>Storybook: gold-framed captions on parchment.</figcaption></figure>
+        <figure><img src="shots/spread-bedtime.jpg" width="2500" height="1250" loading="lazy" alt="A spread in the bedtime theme: dark indigo caption cards over a green meadow"><figcaption>Bedtime: caption cards in night blue with a gold edge.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six short stories, all invented, with pictures drawn as plain SVG. Each has an interior, a cover wrap and a reading view.</p>
+      <ul class="cards">
+        <li class="card"><img src="shots/cover-little-fox.jpg" width="1250" height="1250" loading="lazy" alt="Cover of Fenn Finds a Friend"><div><h3>Fenn Finds a Friend</h3><p>24 pages · 8 × 8 in · ages 3–5 · meadow</p><p class="links"><a href="examples/little-fox-reading.html">Read</a><a href="examples/little-fox-interior.html">Interior</a><a href="examples/little-fox-cover.html">Cover</a></p></div></li>
+        <li class="card"><img src="shots/cover-moon-boat.jpg" width="1250" height="1250" loading="lazy" alt="Cover of The Moon Boat"><div><h3>The Moon Boat</h3><p>12 pages · 8.5 × 8.5 in · ages 2–4 · bedtime</p><p class="links"><a href="examples/moon-boat-reading.html">Read</a><a href="examples/moon-boat-interior.html">Interior</a><a href="examples/moon-boat-cover.html">Cover</a></p></div></li>
+        <li class="card"><img src="shots/cover-pip-and-the-puddle.jpg" width="1250" height="1250" loading="lazy" alt="Cover of Pip Won't Jump"><div><h3>Pip Won’t Jump</h3><p>14 pages · 10 × 8 in · ages 4–6 · crayon</p><p class="links"><a href="examples/pip-and-the-puddle-reading.html">Read</a><a href="examples/pip-and-the-puddle-interior.html">Interior</a><a href="examples/pip-and-the-puddle-cover.html">Cover</a></p></div></li>
+        <li class="card"><img src="shots/cover-seed-swap.jpg" width="1250" height="1250" loading="lazy" alt="Cover of The Seed Who Would Not Sleep"><div><h3>The Seed Who Would Not Sleep</h3><p>12 pages · A4 landscape · ages 4–7 · storybook</p><p class="links"><a href="examples/seed-swap-reading.html">Read</a><a href="examples/seed-swap-interior.html">Interior</a><a href="examples/seed-swap-cover.html">Cover</a></p></div></li>
+        <li class="card"><img src="shots/cover-rabbit-and-moon-ar.jpg" width="1250" height="1250" loading="lazy" alt="Cover of an Arabic book, The Rabbit and the Moon"><div><h3>الأرنب والقمر</h3><p>Arabic, right to left · 8 × 8 in · ages 3–6 · paperboard</p><p class="links"><a href="examples/rabbit-and-moon-ar-reading.html">Read</a><a href="examples/rabbit-and-moon-ar-interior.html">Interior</a><a href="examples/rabbit-and-moon-ar-cover.html">Cover</a></p></div></li>
+        <li class="card"><img src="shots/cover-caracol-corajoso-pt.jpg" width="1250" height="1250" loading="lazy" alt="Cover of the Portuguese book O Caracol Corajoso"><div><h3>O Caracol Corajoso</h3><p>Portuguese · 8.5 × 8.5 in · ages 3–5 · meadow</p><p class="links"><a href="examples/caracol-corajoso-pt-reading.html">Read</a><a href="examples/caracol-corajoso-pt-interior.html">Interior</a><a href="examples/caracol-corajoso-pt-cover.html">Cover</a></p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/picturebook-md
+/plugin install picturebook-md@picturebook-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/picturebook-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/picturebook-md render story.json --out-dir book</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">picturebook-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/picturebook-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

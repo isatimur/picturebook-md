@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/picturebook-md/main/schema/picturebook-md.schema.json",
+  "title": "The Seed Who Would Not Sleep",
+  "author": "Inge Halvorsen",
+  "age": "4-7",
+  "lang": "en",
+  "theme": "storybook",
+  "trim": "a4l",
+  "paper": "cream",
+  "cover": {
+    "image": "art/seed.svg",
+    "blurb": "Under the soil, every seed sleeps until spring.\n\nEvery seed but one."
+  },
+  "pages": [
+    { "layout": "vignette", "image": "art/seed.svg", "alt": "A small seed in dark soil", "text": "Deep in the garden, under the cold brown soil, a seed was meant to be asleep." },
+    { "layout": "split", "side": "left", "image": "art/seed.svg", "alt": "Roots and soil", "text": "All winter long the other seeds dreamed of rain.\n\nBut this seed lay awake." },
+    { "layout": "over", "image": "art/night-sky.svg", "alt": "Stars above the garden", "text": "\"What is up there?\" she wondered. \"Something is shining.\"" },
+    { "layout": "vignette", "image": "art/seed.svg", "alt": "The seed, listening", "text": "She listened to the worms. She listened to the wind." },
+    { "layout": "split", "side": "right", "image": "art/seed.svg", "alt": "Soil and a tiny crack", "text": "One cold morning she felt a tiny crack open in her coat." },
+    { "layout": "over", "at": "top", "image": "art/seed.svg", "alt": "A green shoot reaching up", "text": "A green shoot pushed up, and up, and up." },
+    { "layout": "full", "image": "art/seed.svg", "alt": "A seedling with two leaves in the sun" },
+    { "layout": "vignette", "image": "art/meadow.svg", "alt": "A wide spring meadow", "text": "The sun was warm. The sky was wide. The world was enormous." },
+    { "layout": "split", "side": "left", "image": "art/snail.svg", "alt": "A snail beside the seedling", "text": "\"You are early,\" said a snail." },
+    { "layout": "over", "image": "art/seed.svg", "alt": "The seedling smiling", "text": "\"I know,\" said the seed. \"I could not wait.\"" },
+    { "layout": "vignette", "image": "art/meadow.svg", "alt": "Flowers opening", "text": "By summer she was taller than the snail, the stones and the fence." },
+    { "layout": "full", "image": "art/meadow.svg", "alt": "A tall flower in a golden field", "text": "And she was glad she had stayed awake." }
+  ]
+}

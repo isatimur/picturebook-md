@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/picturebook-md/main/schema/picturebook-md.schema.json",
+  "title": "الأرنب والقمر",
+  "author": "ليلى حداد",
+  "age": "3-6",
+  "lang": "ar",
+  "theme": "paperboard",
+  "trim": "8x8",
+  "paper": "cream",
+  "cover": {
+    "image": "art/rabbit-moon.svg",
+    "blurb": "في ليلة هادئة، نظر أرنب صغير إلى السماء ورأى قمرًا كبيرًا.\n\nفهل يستطيع أن يصل إليه؟"
+  },
+  "pages": [
+    { "layout": "over", "image": "art/rabbit-moon.svg", "alt": "أرنب أبيض تحت قمر كبير", "text": "في ليلة هادئة، جلس أرنب صغير في الحقل." },
+    { "layout": "split", "image": "art/night-sky.svg", "alt": "نجوم وهلال في سماء زرقاء", "text": "رفع عينيه إلى السماء. كانت مليئة بالنجوم." },
+    { "layout": "vignette", "image": "art/rabbit-moon.svg", "alt": "الأرنب ينظر إلى القمر", "text": "وكان في وسطها قمر كبير ومستدير." },
+    { "layout": "over", "at": "top", "image": "art/rabbit-moon.svg", "alt": "الأرنب يقفز", "text": "قال الأرنب: سأقفز وأصل إلى القمر!" },
+    { "layout": "split", "side": "left", "image": "art/rabbit-moon.svg", "alt": "الأرنب في الهواء", "text": "قفز الأرنب قفزة صغيرة، ثم قفزة كبيرة." },
+    { "layout": "full", "image": "art/night-sky.svg", "alt": "السماء الواسعة", "text": "لكن القمر بقي بعيدًا جدًا." },
+    { "layout": "vignette", "image": "art/rabbit-moon.svg", "alt": "الأرنب حزين", "text": "جلس الأرنب وهو حزين." },
+    { "layout": "over", "image": "art/rabbit-moon.svg", "alt": "ظل القمر في الماء", "text": "ثم نظر إلى الماء، فرأى قمرًا آخر!" },
+    { "layout": "split", "image": "art/moon-boat.svg", "alt": "القمر على سطح البحر", "text": "كان القمر ينام في الماء، قريبًا جدًا." },
+    { "layout": "vignette", "image": "art/rabbit-moon.svg", "alt": "الأرنب يبتسم", "text": "ابتسم الأرنب. لقد وجد قمره." },
+    { "layout": "over", "at": "middle", "image": "art/night-sky.svg", "alt": "نجوم تلمع", "text": "وفي كل ليلة بعد ذلك، كان يزوره." },
+    { "layout": "full", "image": "art/rabbit-moon.svg", "alt": "الأرنب والقمر معًا", "text": "تصبحون على خير." }
+  ]
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-part="cover">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip Won&#39;t Jump: cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chewy&amp;family=Patrick+Hand&amp;display=swap">
+<style>
+@page{size:528.8mm 223.2mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d3c8;min-height:100vh;padding:28px 16px;display:flex;flex-direction:column;align-items:center;gap:26px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.sheet{position:relative;flex:none;overflow:hidden;background:#fff;font-size:calc(var(--fs)*1mm);box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 34px rgba(0,0,0,.18)}
+.bleedbox,.trim{position:absolute;overflow:visible}
+.bleedbox{overflow:hidden;background:var(--paper,#fff)}
+.pic{position:absolute;background-size:cover;background-position:center;background-repeat:no-repeat}
+.pic.noimg{background-color:var(--soft,#ddd)}
+.text{position:absolute;display:flex;align-items:center;overflow:hidden}
+.text .t{width:100%;font-size:calc(1em*var(--scale,1))}
+.text p+p{margin-top:.5em}
+.t-over,.t-full{align-items:flex-end}
+.t-over.at-top{align-items:flex-start}
+.t-over.at-middle{align-items:center}
+.t-over .t,.t-full .t{width:fit-content;max-width:100%;margin-inline:auto}
+.t-split,.t-vignette{text-align:center}
+.cv-title{align-items:flex-start}
+.cv-spine .t{writing-mode:vertical-rl;white-space:nowrap;text-align:center}
+.cv-spine{justify-content:center}
+.cv-title .t,.cv-author .t,.cv-age .t,.cv-blurb .t{text-align:center}
+.spine,.back{position:absolute}
+.mk{position:absolute;background:#000;display:block}
+.blank-side{background:transparent;box-shadow:none}
+.clip{position:relative;overflow:hidden;flex:none;box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 34px rgba(0,0,0,.18)}
+.clip .sheet{position:absolute;top:0;left:0;box-shadow:none}
+.spread{position:relative;display:flex;direction:ltr;flex:none;box-shadow:0 14px 34px rgba(0,0,0,.2)}
+.spread .sheet{box-shadow:none}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:14mm;margin-left:-7mm;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(0,0,0,.16) 46%,rgba(0,0,0,.2) 50%,rgba(0,0,0,.16) 54%,transparent)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.preview .row{display:flex;direction:ltr;gap:6mm;align-items:flex-start;flex:none}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{margin:0;padding:0}
+  body{background:none;display:block;min-height:0}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always;margin:0}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+  .zoomme{zoom:1!important}
+}
+
+.theme-crayon{--paper:#fffdf6;--ink:#232a3b;--accent:#e8473a;--soft:#ffe9a8;--cover:#ffd23f;color:#232a3b}
+.theme-crayon .text{font-family:"Patrick Hand","Chewy","Noto Naskh Arabic","Noto Sans JP",system-ui,sans-serif;font-size:1.14em;line-height:1.28;color:#232a3b}
+.theme-crayon .t-over .t,.theme-crayon .t-full .t{background:#fff;border:.8mm solid #232a3b;border-radius:1.1em .5em 1.2em .6em / .6em 1.1em .5em 1.2em;padding:.4em .9em;box-shadow:1.4mm 1.5mm 0 #232a3b;text-align:center}
+.theme-crayon .t-split{text-align:start;font-size:1.55em;line-height:1.28}
+.theme-crayon .t-vignette{font-size:1.5em}
+.theme-crayon .vig{border-radius:6% 14% 8% 12% / 10% 6% 12% 8%;border:1mm solid #232a3b;box-shadow:2.4mm 2.4mm 0 #e8473a}
+.theme-crayon .cv-title h1{font-family:"Chewy","Noto Sans Arabic",system-ui,sans-serif;font-weight:400;font-size:3.5em;line-height:.98;color:#e8473a;-webkit-text-stroke:.3em #232a3b;paint-order:stroke fill;text-shadow:.06em .07em 0 #232a3b}
+.theme-crayon .cv-sub{font-family:"Patrick Hand",sans-serif;font-size:1.5em;margin-top:.3em;color:#232a3b;-webkit-text-stroke:.3em #fff;paint-order:stroke fill}
+.theme-crayon .cv-author{font-family:"Chewy",sans-serif;font-size:1.5em;align-items:flex-end;justify-content:center}
+.theme-crayon .cv-author p{display:inline-block;background:#fff;color:#232a3b;border:.7mm solid #232a3b;border-radius:1em .4em 1em .5em;padding:.05em .9em;box-shadow:1.2mm 1.2mm 0 #232a3b}
+.theme-crayon .cv-author .t{width:auto;margin:0 auto}
+.theme-crayon .back{background:#ffd23f repeating-linear-gradient(-45deg,transparent 0 5mm,rgba(255,255,255,.28) 5mm 10mm)}
+.theme-crayon .spine{background:#e8473a;border-inline:.8mm solid #232a3b}
+.theme-crayon .cv-blurb{font-family:"Patrick Hand",sans-serif;font-size:1.25em;line-height:1.3;color:#232a3b;background:#fff;border:.7mm solid #232a3b;border-radius:.8em;padding:.5em .8em;box-shadow:1.2mm 1.2mm 0 #232a3b;align-items:center}
+.theme-crayon .cv-age{font-family:"Chewy",sans-serif;font-size:1.2em;color:#232a3b}
+.theme-crayon .cv-spine{font-family:"Chewy",sans-serif;color:#fff;font-size:1em}
+
+.im0{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiNkOGVjZjIiLz4KICA8ZyBmaWxsPSIjOWFiNWMwIj48ZWxsaXBzZSBjeD0iMTUwIiBjeT0iMTMwIiByeD0iMTEwIiByeT0iMzAiLz48ZWxsaXBzZSBjeD0iNTYwIiBjeT0iOTAiIHJ4PSIxMzAiIHJ5PSIzMiIvPjwvZz4KICA8ZyBzdHJva2U9IiM1ZjkzYTgiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMjAwIDE3MHY0MCIvPjxwYXRoIGQ9Ik0yMzAgMTc1djUwIi8+PHBhdGggZD0iTTY0MCAxMzB2NjAiLz48cGF0aCBkPSJNNjEwIDEzNXY1MCIvPjxwYXRoIGQ9Ik00MjAgMTUwdjQwIi8+PC9nPgogIDxwYXRoIGQ9Ik0wIDM4MCBDMTIwIDM1MCAyNDAgMzcwIDM2MCAzOTAgQzUwMCA0MTAgNjQwIDM2MCA4MDAgMzgwIEw4MDAgODAwIEwwIDgwMFoiIGZpbGw9IiM4ZGM2N2EiLz4KICA8ZWxsaXBzZSBjeD0iNDAwIiBjeT0iNTYwIiByeD0iMzYwIiByeT0iMTkwIiBmaWxsPSIjN2ZiNmQ2Ii8+CiAgPGVsbGlwc2UgY3g9IjQwMCIgY3k9IjU2MCIgcng9IjMwMCIgcnk9IjE1MCIgZmlsbD0iIzljY2JlNCIvPgogIDxnIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI4IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii44Ij48ZWxsaXBzZSBjeD0iNDAwIiBjeT0iNTgwIiByeD0iNzAiIHJ5PSIyMiIvPjxlbGxpcHNlIGN4PSI0MDAiIGN5PSI1ODAiIHJ4PSIxMzAiIHJ5PSI0MiIvPjwvZz4KICA8ZyBmaWxsPSIjNWVhYjU3Ij48ZWxsaXBzZSBjeD0iMTgwIiBjeT0iNTIwIiByeD0iNTgiIHJ5PSIyMiIvPjxlbGxpcHNlIGN4PSI2MjAiIGN5PSI2MjAiIHJ4PSI2NCIgcnk9IjI0Ii8+PC9nPgogIDxjaXJjbGUgY3g9IjYyMCIgY3k9IjYwMCIgcj0iMTQiIGZpbGw9IiNmZjhmYTMiLz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgNDMwKSI+CiAgICA8ZWxsaXBzZSBjeD0iMCIgY3k9IjYwIiByeD0iODYiIHJ5PSI2NCIgZmlsbD0iIzVlYWI1NyIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iODQiIHJ4PSI1MiIgcnk9IjM4IiBmaWxsPSIjY2ZlOGEwIi8+CiAgICA8Y2lyY2xlIGN4PSItNDgiIGN5PSItNiIgcj0iMzQiIGZpbGw9IiM1ZWFiNTciLz48Y2lyY2xlIGN4PSI0OCIgY3k9Ii02IiByPSIzNCIgZmlsbD0iIzVlYWI1NyIvPgogICAgPGNpcmNsZSBjeD0iLTQ4IiBjeT0iLTgiIHI9IjIyIiBmaWxsPSIjZmZmIi8+PGNpcmNsZSBjeD0iNDgiIGN5PSItOCIgcj0iMjIiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSItNDQiIGN5PSItNiIgcj0iMTEiIGZpbGw9IiMzYjIyMTYiLz48Y2lyY2xlIGN4PSI0NCIgY3k9Ii02IiByPSIxMSIgZmlsbD0iIzNiMjIxNiIvPgogICAgPHBhdGggZD0iTS00NCA1MiBRMCA4NCA0NCA1MiIgc3Ryb2tlPSIjM2Q3YTNhIiBzdHJva2Utd2lkdGg9IjciIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwvZz4KICA8ZyBmaWxsPSIjZTg0NzNhIj48ZWxsaXBzZSBjeD0iMjUwIiBjeT0iNzIwIiByeD0iMjAiIHJ5PSIxMCIvPjwvZz4KPC9zdmc+Cg==")}
+.im1{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgODAwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjgwMCI+CiAgPHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiNmYmU5YzIiLz4KICA8Y2lyY2xlIGN4PSI2NDAiIGN5PSIxNTAiIHI9IjcwIiBmaWxsPSIjZmZkMzZhIi8+CiAgPHBhdGggZD0iTTAgNTIwIEMxNjAgNDUwIDMyMCA0ODAgNDYwIDUzMCBDNjAwIDU4MCA3MDAgNTIwIDgwMCA1NDAgTDgwMCA4MDAgTDAgODAwWiIgZmlsbD0iIzllZDE4NCIvPgogIDxwYXRoIGQ9Ik0wIDY1MCBDMTgwIDYwMCAzNDAgNjQwIDUwMCA2ODAgQzY0MCA3MTUgNzIwIDY4MCA4MDAgNjkwIEw4MDAgODAwIEwwIDgwMFoiIGZpbGw9IiM2ZmI4NzIiLz4KICA8cGF0aCBkPSJNMTEwIDU2MCBDMjIwIDQ0MCAzODAgNDUwIDQ3MCA1NjBaIiBmaWxsPSIjNGY5YjViIi8+PHBhdGggZD0iTTI0MCAzMDAgQzMzMCAzODAgMzMwIDQ3MCAyODAgNTQwIEMxOTAgNDcwIDE4MCAzNzAgMjQwIDMwMFoiIGZpbGw9IiM1ZWFiNTciLz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgNTIwKSI+CiAgICA8cGF0aCBkPSJNLTE3MCAxMDAgQy0yMDAgMjAgLTE2MCAtMTAgLTEwMCAtMjAgQzAgLTM0IDEwMCAtMzQgMTgwIC0xMCBDMjQwIDEwIDI1MCA4MCAyMDAgMTAwWiIgZmlsbD0iI2YyYjg4MCIvPgogICAgPHBhdGggZD0iTTE3MCAtMTAgQzIxMCAtNjAgMjAwIC0xMjAgMTgwIC0xNjAiIHN0cm9rZT0iI2YyYjg4MCIgc3Ryb2tlLXdpZHRoPSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxNSAtNCBDMjYyIC01MCAyNjggLTExMCAyNjAgLTE1MCIgc3Ryb2tlPSIjZjJiODgwIiBzdHJva2Utd2lkdGg9IjIyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxjaXJjbGUgY3g9IjE4MCIgY3k9Ii0xNjYiIHI9IjE1IiBmaWxsPSIjM2IyMjE2Ii8+PGNpcmNsZSBjeD0iMjYwIiBjeT0iLTE1NiIgcj0iMTUiIGZpbGw9IiMzYjIyMTYiLz4KICAgIDxjaXJjbGUgY3g9Ii0yMCIgY3k9Ii03MCIgcj0iMTMwIiBmaWxsPSIjZTg0NzNhIi8+PGNpcmNsZSBjeD0iLTIwIiBjeT0iLTcwIiByPSI5NiIgZmlsbD0iI2YwNmE1YSIvPjxjaXJjbGUgY3g9Ii0yMCIgY3k9Ii03MCIgcj0iNjIiIGZpbGw9IiNlODQ3M2EiLz48Y2lyY2xlIGN4PSItMjAiIGN5PSItNzAiIHI9IjI4IiBmaWxsPSIjZjA2YTVhIi8+CiAgICA8cGF0aCBkPSJNMjA1IDcwIFEyMzAgODYgMjUyIDY0IiBzdHJva2U9IiMzYjIyMTYiIHN0cm9rZS13aWR0aD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgo8L3N2Zz4K")}
+</style>
+</head>
+<body>
+<section class="sheet zoomme cover theme-crayon" id="cover" data-w="528.8" data-tw="508.8" data-th="203.2" data-spine="0.8" data-spine-x="254" data-hinge="8" data-safe="10" style="width:528.8mm;height:223.2mm;--fs:7.32">
+<div class="bleedbox" style="left:7mm;top:7mm;width:514.8mm;height:209.2mm;"><div class="trim" style="left:3mm;top:3mm;width:508.8mm;height:203.2mm"><div class="back" style="left:-3mm;top:-3mm;width:257mm;height:209.2mm"></div><div class="pic cv-art im0" role="img" aria-label="Cover of Pip Won&#39;t Jump" style="left:254.8mm;top:-3mm;width:257mm;height:209.2mm"></div><div class="spine" style="left:254mm;top:-3mm;width:0.8mm;height:209.2mm"></div><div class="text cv-title" data-zone="front" style="left:262.8mm;top:10mm;width:236mm;height:73.28mm"><div class="t"><h1 dir="auto">Pip Won&#39;t Jump</h1><p class="cv-sub" dir="auto">A frog, a pond and one big splash</p></div></div><div class="text cv-author" data-zone="front" style="left:262.8mm;top:171.216mm;width:236mm;height:21.984mm"><div class="t"><p dir="auto">Dana Okafor-Reyes</p></div></div><div class="text cv-blurb" data-zone="back" style="left:10mm;top:10mm;width:236mm;height:91.6mm"><div class="t"><p dir="auto">Every frog on the pond can jump. Every frog but Pip.</p><p dir="auto">What is a frog to do?</p></div></div><div class="text cv-age" data-zone="back" style="left:10mm;top:108.928mm;width:236mm;height:18.32mm"><div class="t"><p dir="auto">Ages <bdi dir="ltr">4-6</bdi> · Art by the author</p></div></div></div></div>
+<i class="mk" style="left:0mm;top:9.95mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:9.95mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:0mm;top:213.15mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:9.95mm;top:217.2mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:522.8mm;top:9.95mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:518.75mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:522.8mm;top:213.15mm;width:6mm;height:0.1mm"></i><i class="mk" style="left:518.75mm;top:217.2mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:263.95mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:263.95mm;top:217.2mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:264.75mm;top:0mm;width:0.1mm;height:6mm"></i><i class="mk" style="left:264.75mm;top:217.2mm;width:0.1mm;height:6mm"></i></section>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.text').forEach(function(t){var s=1;t.style.setProperty('--scale','1');while(t.scrollHeight>t.clientHeight+1&&s>0.4){s=Math.round((s-0.03)*100)/100;t.style.setProperty('--scale',String(s));}t.setAttribute('data-scale',String(s));if(s<min)min=s;if(t.scrollHeight>t.clientHeight+1)bad++;});var r=document.documentElement;r.setAttribute('data-min-scale',String(min));r.setAttribute('data-fit',bad?'overflow':'ok');}
+function zoom(){var p=matchMedia('print').matches;document.querySelectorAll('.zoomme').forEach(function(e){var w=parseFloat(e.getAttribute('data-w'))*3.7795;var z=Math.min(1.6,(document.documentElement.clientWidth-32)/w);e.style.zoom=p||!(z>0)?'':String(z);});}
+function go(){zoom();fit();}
+go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener('load',go);addEventListener('resize',zoom);addEventListener('beforeprint',go);addEventListener('afterprint',go);})();</script>
+</body>
+</html>

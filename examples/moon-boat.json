@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/picturebook-md/main/schema/picturebook-md.schema.json",
+  "title": "The Moon Boat",
+  "subtitle": "A bedtime story",
+  "author": "Tomas Wren",
+  "age": "2-4",
+  "lang": "en",
+  "theme": "bedtime",
+  "trim": "8.5x8.5",
+  "paper": "premium",
+  "cover": {
+    "image": "art/moon-boat.svg",
+    "blurb": "When the moon rises, a little boat sails out to meet it.\n\nA quiet story for the end of the day."
+  },
+  "pages": [
+    { "layout": "over", "image": "art/night-sky.svg", "alt": "A crescent moon in a deep blue sky", "text": "When the day was done, the moon came out." },
+    { "layout": "vignette", "image": "art/moon-boat.svg", "alt": "A small boat on a calm night sea", "text": "Down by the harbour, a small boat woke up." },
+    { "layout": "split", "side": "right", "image": "art/night-sky.svg", "alt": "Stars over the water", "text": "\"Where are you going?\" asked the stars." },
+    { "layout": "over", "at": "top", "image": "art/moon-boat.svg", "alt": "The boat sailing towards a big round moon", "text": "\"To see the moon,\" said the boat." },
+    { "layout": "full", "image": "art/moon-boat.svg", "alt": "The boat on a path of moonlight" },
+    { "layout": "vignette", "image": "art/rabbit-moon.svg", "alt": "A rabbit gazing at a huge moon", "text": "On the shore, a rabbit waved goodnight." },
+    { "layout": "split", "side": "left", "image": "art/moon-boat.svg", "alt": "Waves rocking the boat", "text": "The waves rocked, and rocked, and rocked." },
+    { "layout": "over", "image": "art/night-sky.svg", "alt": "Two golden stars", "text": "The sky grew wide and warm and still." },
+    { "layout": "vignette", "image": "art/moon-boat.svg", "alt": "The boat resting on silver water", "text": "At last the boat stopped, right under the moon." },
+    { "layout": "over", "at": "middle", "image": "art/moon-boat.svg", "alt": "The moon, very close", "text": "\"Hello,\" whispered the moon. \"I hoped you would come.\"" },
+    { "layout": "split", "side": "right", "image": "art/night-sky.svg", "alt": "The moon smiling down", "text": "The boat yawned a very small yawn." },
+    { "layout": "full", "image": "art/moon-boat.svg", "alt": "Everything quiet and blue", "text": "Goodnight, little boat. Goodnight, moon." }
+  ]
+}
