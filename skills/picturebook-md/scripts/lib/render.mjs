@@ -220,6 +220,8 @@ ${fontLink(themes)}
 ${BASE_CSS}
 ${themes.map((t) => t.css).join('\n')}
 ${ctx.images.css}
+/* Joined scripts: a heavy outline fills the joins and clips the letter shapes. Keep the theme's stroke colour, thin the stroke. */
+.cv-title :is(h1,.cv-sub):is(:lang(ar),:lang(fa),:lang(ur),:lang(he),:dir(rtl)){-webkit-text-stroke-width:.1em;text-shadow:none}
 </style>
 </head>
 <body>
